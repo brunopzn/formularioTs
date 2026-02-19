@@ -1,0 +1,20 @@
+{
+  "name": "formulariojs",
+  "version": "1.0.0",
+  "description": "Este projeto consiste em um sistema de validação de formulário desenvolvido com **TypeScript** e manipulação nativa do DOM. O objetivo principal é garantir a integridade dos dados inseridos pelo usuário, aplicando regras de negócio específicas antes de permitir o envio (*submit*).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brunopzn/formularioTs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/brunopzn/formularioTs/issues"
+  },
+  "homepage": "https://github.com/brunopzn/formularioTs#readme"
+}
